@@ -1,4 +1,4 @@
-# Welcome to the Bar code/QR code_Generator_GUI_App - Python/Tkinter wiki!
+# Welcome to the Bar code/QR code Generator (GUI) App - Python/Tkinter wiki!
 
 #### 1) Installing the required python packages:
 
